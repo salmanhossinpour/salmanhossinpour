@@ -1,7 +1,4 @@
-<!-- ==================== هدر متحرک ==================== -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=36BCF7&height=200&section=header&text=Salman%20Hossinpour&fontSize=80&fontAlignY=40&desc=TypeScript%20Developer%20%7C%20Open%20Source%20Enthusiast&descAlignY=60&descSize=20" width="100%" />
-</div>
+
 
 <!-- ==================== بیو ==================== -->
 <h3 align="center">ICT Engineer / Open Source Enthusiast</h3>
