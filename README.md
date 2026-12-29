@@ -83,13 +83,17 @@ An online and offline backgammon experience designed around classic Iranian rule
 <img src="https://github.com/user-attachments/assets/fb914a17-2976-46ff-ba8a-3309d50cc911" alt="LinuxQuest interactive learning screenshot" width="100%" />
 </a>
 
-### 04 / LINUXQUEST
+<a href="https://github.com/salmanhossinpour/buyiokit">
+<img src="https://raw.githubusercontent.com/salmanhossinpour/buyiokit/main/docs/screenshots/landing-fa.png" alt="BuyioKit landing page screenshot" width="100%" />
+</a>
 
-**Interactive Linux & DevOps learning**
+### 04 / BUYIOKIT
 
-A browser-based learning environment featuring a simulated Bash terminal, virtual file system, practical challenges and guided learning.
+**Privacy-first browser tools & web office suite**
 
-[VIEW REPOSITORY ↗](https://github.com/salmanhossinpour/linuxQust)
+A multilingual, fully client-side platform bringing together 547 browser-based tools and a web office suite with Excel, Word, Publisher and Visio.
+
+[VIEW REPOSITORY ↗](https://github.com/salmanhossinpour/buyiokit) · [LIVE DEMO ↗](https://salmanhossinpour.github.io/buyiokit/)
 
 </td>
 </tr>
