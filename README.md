@@ -2,7 +2,9 @@
 
 <div align="center">
 
-# SALMAN HOSSEINPOUR
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=34&duration=2600&pause=1000&color=111111&center=true&vCenter=true&width=800&height=70&lines=SALMAN+HOSSEINPOUR;ICT+ENGINEER;SOFTWARE+DEVELOPER;OPEN-SOURCE+BUILDER" alt="Animated profile title" />
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=130&color=0:111111,100:777777&text=BUILD.%20AUTOMATE.%20CREATE.&fontColor=ffffff&fontSize=24&fontAlignY=55&animation=twinkling&stroke=ffffff" width="100%" alt="Animated monochrome profile banner" />
 
 ### ICT ENGINEER · SOFTWARE DEVELOPER · OPEN-SOURCE BUILDER
 
@@ -16,7 +18,9 @@
 
 ---
 
-## ABOUT
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2200&pause=900&color=111111&center=true&vCenter=true&width=480&height=42&lines=ABOUT+%2F+WHAT+I+DO" alt="ABOUT / WHAT I DO animated heading" />
+</p>
 
 I'm Salman, an ICT engineer and software developer interested in building practical software, reliable infrastructure and polished user experiences.
 
@@ -24,7 +28,11 @@ My work spans **networking and IT infrastructure, full-stack development, automa
 
 ---
 
-## SELECTED WORK
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2200&pause=900&color=111111&center=true&vCenter=true&width=620&height=42&lines=SELECTED+WORK+%2F+PROJECTS" alt="SELECTED WORK / PROJECTS animated heading" />
+</p>
+
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2400&pause=700&color=555555&center=true&vCenter=true&width=650&height=28&lines=Six+projects.+Different+ideas.+One+builder.;Explore+the+work+behind+the+screens." alt="Animated projects intro" /></p>
 
 A selection of pinned projects. Each preview uses a real screenshot stored in its own repository.
 
@@ -133,9 +141,13 @@ A responsive content-design tool for creating Persian news stories and multi-sli
 
 ---
 
-## TOOLKIT
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2200&pause=900&color=111111&center=true&vCenter=true&width=620&height=42&lines=TOOLKIT+%2F+TECHNOLOGIES" alt="TOOLKIT / TECHNOLOGIES animated heading" />
+</p>
 
 <div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=1800&pause=700&color=111111&center=true&vCenter=true&width=360&height=30&lines=DEVELOPMENT;INFRASTRUCTURE+%26+SYSTEMS;FOCUS+AREAS" alt="Animated skill categories" />
 
 **DEVELOPMENT**
 
@@ -163,9 +175,13 @@ Network & IT Infrastructure · Fiber Optics · IT Support · Linux & DevOps · F
 
 ---
 
-## GITHUB ACTIVITY
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2200&pause=900&color=111111&center=true&vCenter=true&width=700&height=42&lines=GITHUB+ACTIVITY+%2F+CONTRIBUTIONS" alt="GITHUB ACTIVITY / CONTRIBUTIONS animated heading" />
+</p>
 
 <div align="center">
+
+<img src="https://raw.githubusercontent.com/salmanhossinpour/salmanhossinpour/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake" />
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=salmanhossinpour&theme=github_dark" width="100%" alt="GitHub contribution summary" />
 
@@ -176,7 +192,9 @@ Network & IT Infrastructure · Fiber Optics · IT Support · Linux & DevOps · F
 
 ---
 
-## LET'S CONNECT
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2200&pause=900&color=111111&center=true&vCenter=true&width=700&height=42&lines=LET'S+CONNECT+%2F+COLLABORATE" alt="LET'S CONNECT / COLLABORATE animated heading" />
+</p>
 
 <div align="center">
 
@@ -184,6 +202,8 @@ Network & IT Infrastructure · Fiber Optics · IT Support · Linux & DevOps · F
 
 [![GitHub](https://img.shields.io/badge/Follow_on_GitHub-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/salmanhossinpour)
 [![Email](https://img.shields.io/badge/Send_an_Email-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:salmanebi8022@gmail.com)
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=2400&pause=900&color=555555&center=true&vCenter=true&width=420&height=28&lines=THANKS+FOR+VISITING.;LET'S+BUILD+SOMETHING+USEFUL." alt="Animated sign-off" />
 
 <sub>© Salman Hosseinpour · Designed in monochrome.</sub>
 
