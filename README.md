@@ -79,13 +79,13 @@ An online and offline backgammon experience designed around classic Iranian rule
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/salmanhossinpour/linuxQust">
-<img src="https://github.com/user-attachments/assets/fb914a17-2976-46ff-ba8a-3309d50cc911" alt="LinuxQuest interactive learning screenshot" width="100%" />
-</a>
-
 <a href="https://github.com/salmanhossinpour/buyiokit">
 <img src="https://raw.githubusercontent.com/salmanhossinpour/buyiokit/main/docs/screenshots/landing-fa.png" alt="BuyioKit landing page screenshot" width="100%" />
 </a>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2600&pause=900&color=111111&center=true&vCenter=true&width=460&lines=BUYIOKIT+%2F%2F+547+Browser+Tools;One+Toolkit.+One+Web+Office.;Privacy-first.+Client-side.+Multilingual." alt="Animated BuyioKit tagline" />
+</p>
 
 ### 04 / BUYIOKIT
 
