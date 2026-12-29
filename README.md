@@ -1,78 +1,186 @@
-
-
-<!-- ==================== بیو ==================== -->
-<h3 align="center">ICT Engineer / Open Source Enthusiast</h3>
-
-<p align="center">
-  <a href="https://github.com/salmanhossinpour?tab=followers">
-    <img src="https://img.shields.io/github/followers/salmanhossinpour?label=Followers&style=for-the-badge&color=36BCF7&logo=github" alt="Followers" />
-  </a>
-  <a href="https://github.com/salmanhossinpour">
-    <img src="https://komarev.com/ghpvc/?username=salmanhossinpour&label=Profile%20Views&color=36BCF7&style=for-the-badge" alt="Profile Views" />
-  </a>
-  <a href="https://github.com/salmanhossinpour?tab=repositories&sort=stargazers">
-    <img src="https://img.shields.io/github/stars/salmanhossinpour?label=Total%20Stars&style=for-the-badge&color=FFD700&logo=github" alt="Total Stars" />
-  </a>
-</p>
-
-<!-- ==================== مهارت‌ها (اضافه شدن Antigravity) ==================== -->
-<h2 align="center">🛠️ مهارت‌ها و تکنولوژی‌ها</h2>
+<!-- SALMAN HOSSEINPOUR · MONOCHROME PROFILE -->
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,tailwind,prisma,postgres,docker,git,github,vscode&theme=dark" />
-  <br/><br/>
-  <a href="https://antigravity.google" target="_blank">
-    <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/antigravity-color.png" width="60" height="60" alt="Antigravity" title="Google Antigravity" />
-  </a>
+
+# SALMAN HOSSEINPOUR
+
+### ICT ENGINEER · SOFTWARE DEVELOPER · OPEN-SOURCE BUILDER
+
+**Building useful digital products across infrastructure, web engineering, automation and interactive experiences.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/salmanhossinpour)
+[![Repositories](https://img.shields.io/badge/Repositories-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/salmanhossinpour?tab=repositories)
+[![Email](https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:salmanebi8022@gmail.com)
+
 </div>
 
-<!-- ==================== آمار گیت‌هاب ==================== -->
-<h2 align="center">📊 آمار گیت‌هاب</h2>
+---
+
+## ABOUT
+
+I'm Salman, an ICT engineer and software developer interested in building practical software, reliable infrastructure and polished user experiences.
+
+My work spans **networking and IT infrastructure, full-stack development, automation, Linux/DevOps, and AI-powered applications**. I enjoy taking an idea from an initial concept to a usable product.
+
+---
+
+## SELECTED WORK
+
+A selection of pinned projects. Each preview uses a real screenshot stored in its own repository.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/salmanhossinpour/Ultradio">
+<img src="https://github.com/user-attachments/assets/da6ef67d-5fbb-45ec-89d8-281d34f8499c" alt="Ultra Radio application screenshot" width="100%" />
+</a>
+
+### 01 / ULTRADIO
+
+**Retro web radio & live audio streaming**
+
+A browser-based radio experience inspired by Windows 95 and Winamp, with live stations, audio visualizers, metadata and PWA support.
+
+[VIEW REPOSITORY ↗](https://github.com/salmanhossinpour/Ultradio)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/salmanhossinpour/hadsolite">
+<img src="https://github.com/user-attachments/assets/9ccf8ab8-8509-44e4-a21f-da409325f444" alt="Hadsolite word game screenshot" width="100%" />
+</a>
+
+### 02 / HADSOLITE
+
+**Persian word puzzle game**
+
+A Persian word-connection game with daily challenges, leaderboard, rewards and a minimal dark interface.
+
+[VIEW REPOSITORY ↗](https://github.com/salmanhossinpour/hadsolite)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/salmanhossinpour/takhteh-PRo">
+<img src="https://github.com/user-attachments/assets/ac71aeac-490c-4589-8662-a181f7f2d01b" alt="Takhteh Pro backgammon screenshot" width="100%" />
+</a>
+
+### 03 / TAKHTEH-PRO
+
+**Work-break backgammon**
+
+An online and offline backgammon experience designed around classic Iranian rules, smooth gameplay and a quick boss-key mode.
+
+[VIEW REPOSITORY ↗](https://github.com/salmanhossinpour/takhteh-PRo)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/salmanhossinpour/linuxQust">
+<img src="https://github.com/user-attachments/assets/fb914a17-2976-46ff-ba8a-3309d50cc911" alt="LinuxQuest interactive learning screenshot" width="100%" />
+</a>
+
+### 04 / LINUXQUEST
+
+**Interactive Linux & DevOps learning**
+
+A browser-based learning environment featuring a simulated Bash terminal, virtual file system, practical challenges and guided learning.
+
+[VIEW REPOSITORY ↗](https://github.com/salmanhossinpour/linuxQust)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/salmanhossinpour/Divantable">
+<img src="https://raw.githubusercontent.com/salmanhossinpour/Divantable/main/docs/screenshots/01-title-screen.png" alt="Divantable 3D tabletop games screenshot" width="100%" />
+</a>
+
+### 05 / DIVANTABLE
+
+**3D tabletop games collection**
+
+A collection of 13 classic tabletop games with 3D environments, multiplayer features, AI opponents and PWA support.
+
+[VIEW REPOSITORY ↗](https://github.com/salmanhossinpour/Divantable)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/salmanhossinpour/TiterNegar">
+<img src="https://raw.githubusercontent.com/salmanhossinpour/TiterNegar/main/docs/screenshots/desktop-story.png" alt="TiterNegar story editor screenshot" width="100%" />
+</a>
+
+### 06 / TITERNEGAR
+
+**Persian news story & carousel studio**
+
+A responsive content-design tool for creating Persian news stories and multi-slide carousels, with brand kits and typography controls.
+
+[VIEW REPOSITORY ↗](https://github.com/salmanhossinpour/TiterNegar) · [LIVE DEMO ↗](https://salmanhossinpour.github.io/TiterNegar/)
+
+</td>
+</tr>
+</table>
+
+---
+
+## TOOLKIT
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=salmanhossinpour&theme=radical" width="100%" />
+
+**DEVELOPMENT**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=white)
+![React](https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-111111?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**INFRASTRUCTURE & SYSTEMS**
+
+![Linux](https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-111111?style=flat-square&logo=cisco&logoColor=white)
+![MikroTik](https://img.shields.io/badge/MikroTik-111111?style=flat-square&logo=mikrotik&logoColor=white)
+![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=white)
+
+**FOCUS AREAS**
+
+Network & IT Infrastructure · Fiber Optics · IT Support · Linux & DevOps · Full-Stack Development · AI Applications · Automation
+
 </div>
 
-<br/>
+---
+
+## GITHUB ACTIVITY
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=salmanhossinpour&theme=radical" width="32%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=salmanhossinpour&theme=radical" width="32%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=salmanhossinpour&theme=radical&utcOffset=3.5" width="32%" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=salmanhossinpour&theme=github_dark" width="100%" alt="GitHub contribution summary" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=salmanhossinpour&theme=github_dark" width="49%" alt="Top repository languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=salmanhossinpour&theme=github_dark" width="49%" alt="Most used commit languages" />
+
 </div>
 
-<!-- ==================== پروژه‌های ویژه ==================== -->
-<h2 align="center">🚀 پروژه‌های ویژه</h2>
+---
+
+## LET'S CONNECT
 
 <div align="center">
-  <a href="https://github.com/salmanhossinpour/Ultradio">
-    <img src="https://img.shields.io/badge/Ultradio-Repository-36BCF7?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://github.com/salmanhossinpour/hadsolite">
-    <img src="https://img.shields.io/badge/hadsolite-Repository-36BCF7?style=for-the-badge&logo=github" />
-  </a>
-  <br/>
-  <a href="https://github.com/salmanhossinpour/takhteh-PRo">
-    <img src="https://img.shields.io/badge/takhteh--PRo-Repository-36BCF7?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://github.com/salmanhossinpour/HRMS-Ai">
-    <img src="https://img.shields.io/badge/HRMS--Ai-Repository-36BCF7?style=for-the-badge&logo=github" />
-  </a>
-</div>
 
-<!-- ==================== ارتباط ==================== -->
-<h2 align="center">📫 راه‌های ارتباطی</h2>
+**Have an interesting project or collaboration in mind?**
 
-<p align="center">
-  <a href="https://github.com/salmanhossinpour">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:salmanebi8022@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+[![GitHub](https://img.shields.io/badge/Follow_on_GitHub-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/salmanhossinpour)
+[![Email](https://img.shields.io/badge/Send_an_Email-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:salmanebi8022@gmail.com)
 
-<!-- ==================== فوتر ==================== -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=36BCF7&height=100&section=footer" width="100%" />
+<sub>© Salman Hosseinpour · Designed in monochrome.</sub>
+
 </div>
