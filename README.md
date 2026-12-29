@@ -84,7 +84,7 @@ An online and offline backgammon experience designed around classic Iranian rule
 </a>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2600&pause=900&color=111111&center=true&vCenter=true&width=460&lines=BUYIOKIT+%2F%2F+547+Browser+Tools;One+Toolkit.+One+Web+Office.;Privacy-first.+Client-side.+Multilingual." alt="Animated BuyioKit tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2400&pause=800&color=111111&center=true&vCenter=true&width=290&height=70&repeat=true&lines=BUYIOKIT+%2F%2F+547+Tools;One+Toolkit.+One+Web+Office.;Privacy-first.+Client-side." alt="Animated BuyioKit tagline" />
 </p>
 
 ### 04 / BUYIOKIT
